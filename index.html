@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>yvvonie · Yingying Guo</title><meta name="description" content="Yingying Guo studies how AI agents learn from experience. Explore her research, software projects, and papers.">
+<title>Yingying’s Personal Page · Yingying Guo</title><meta name="description" content="Yingying Guo studies how AI agents learn from experience. Explore her research, software projects, and papers.">
 <link rel="stylesheet" href="style.css"><script src="board.js" defer></script><script src="projects.js" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
-<header><nav aria-label="Main navigation"><a class="brand" href="#top"><span aria-hidden="true" class="mark">y</span>yvvonie</a><div><a href="#projects">Projects</a><a href="#papers">Papers</a><a href="https://github.com/yvvonie">GitHub</a><a href="https://scholar.google.com/citations?user=vMy_RYEAAAAJ">Google Scholar</a></div></nav></header>
+<header><nav aria-label="Main navigation"><a class="brand" href="#top"><span aria-hidden="true" class="mark">y</span>Yingying’s Personal Page</a><div><a href="#projects">Projects</a><a href="#papers">Papers</a><a href="https://github.com/yvvonie">GitHub</a><a href="https://scholar.google.com/citations?user=vMy_RYEAAAAJ">Google Scholar</a></div></nav></header>
 <main id="main"><section class="hero" aria-labelledby="name">
 <div class="intro"><p class="eyebrow">Computer science &amp; engineering</p><h1 id="name">Yingying<br><em>Guo</em><span class="period">.</span></h1>
 <p class="lede">How do AI agents learn from experience?</p>
@@ -12,11 +12,9 @@
 <figure class="demo"><div class="figtop"><span>EVOPLAY</span><span>Game environment</span></div><div class="gridwrap"><div id="board" role="img" aria-label="Illustrative Four in a Row board with an orange diagonal"></div></div><figcaption><div><span class="caption">How do agents evolve in playing games?</span><strong>Four in a Row</strong></div><button hidden id="replay" type="button">Replay moves</button></figcaption></figure>
 </section>
 <section class="section" id="projects"><div class="section-heading"><h2 id="projects-heading">Selected projects</h2>
-<div class="project-controls" hidden>
-  <span id="project-position" aria-live="polite" aria-atomic="true"></span>
-  <button type="button" aria-controls="project-track" aria-label="Previous project" id="project-prev">←</button>
-  <button type="button" aria-controls="project-track" aria-label="Next project" id="project-next">→</button>
-</div></div>
+<span id="project-position" aria-live="polite" aria-atomic="true"></span>
+</div>
+<div class="project-stage">
 <div class="projects" id="project-track" role="region" aria-labelledby="projects-heading" tabindex="0">
 <article>
   <div class="project-copy">
@@ -32,7 +30,7 @@
     <p class="eyebrow">Robotics benchmark</p>
     <h3>RoboSynChallenge</h3>
     <p>I helped organize this NeurIPS competition and evaluate how policies trained on synthetic data perform on real robots. I added a simulation task in which a robot opens a drawer and places an object inside.</p>
-    <div class="links"><a href="https://github.com/EDEM-AI/RoboSynChallenge" aria-label="RoboSynChallenge GitHub repository">GitHub</a><a href="https://github.com/EDEM-AI/RoboSynChallenge/pull/1">Drawer task (PR #1)</a><a href="https://arxiv.org/abs/2608.12416">arXiv paper</a><a href="https://blog.neurips.cc/2026/07/28/neurips-2026-competitions-announced/">NeurIPS 2026</a></div>
+    <div class="links"><a href="https://github.com/EDEM-AI/RoboSynChallenge" aria-label="RoboSynChallenge GitHub repository">GitHub</a><a href="https://github.com/EDEM-AI/RoboSynChallenge/pull/1">Drawer task (PR #1)</a><a href="https://arxiv.org/abs/2608.12416">arXiv paper</a><a href="https://robosyn-bench.net/#/home">Competition website</a></div>
   </div>
   <img class="project-overview" src="assets/projects/robosynchallenge.png" width="1200" height="548" loading="lazy" alt="A robot opens a drawer and places an object inside in simulation. Policies trained on synthetic data are evaluated on real robots.">
 </article>
@@ -54,6 +52,11 @@
   </div>
   <img class="project-overview" src="assets/projects/mindscape.png" width="1200" height="548" loading="lazy" alt="Speech analysis produces transcripts and acoustic emotion scores. Hybrid search retrieves material from 139 DSM-5 reference entries.">
 </article>
+</div>
+<div class="project-controls" hidden>
+  <button type="button" aria-controls="project-track" aria-label="Previous project" id="project-prev">←</button>
+  <button type="button" aria-controls="project-track" aria-label="Next project" id="project-next">→</button>
+</div>
 </div></section>
 <section class="section papers" id="papers"><div class="section-heading"><h2>Selected papers</h2><span>2026</span></div>
 <article><div><h3><a href="https://arxiv.org/abs/2608.07490">Experience-Sensitive Game Learning: A Behavioral Study of Humans and Language Agents</a></h3><p><b>Yingying Guo</b>, Zhuoxuan Ju, Ruibo Ming, Ruicheng Feng, and Jinjin Gu</p></div><a class="paperlink" href="https://arxiv.org/abs/2608.07490">arXiv:2608.07490</a></article>
