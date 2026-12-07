@@ -1,14 +1,22 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yingying’s Personal Page · Yingying Guo</title><meta name="description" content="Yingying Guo studies how AI agents learn from experience. Explore her research, software projects, and papers.">
-<link rel="stylesheet" href="style.css?v=coast-collage"><script src="board.js" defer></script><script src="projects.js" defer></script></head>
+<link rel="stylesheet" href="style.css?v=profile-nav"><script src="board.js" defer></script><script src="projects.js" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
-<header><nav aria-label="Main navigation"><a class="brand" href="#top"><span aria-hidden="true" class="mark">y</span>Yingying’s Personal Page</a><div><a href="#projects">Projects</a><a href="#papers">Papers</a><a href="https://github.com/yvvonie">GitHub</a><a href="https://scholar.google.com/citations?user=vMy_RYEAAAAJ">Google Scholar</a></div></nav></header>
+<header>
+  <nav aria-label="Main navigation">
+    <a class="brand" href="#top"><span aria-hidden="true" class="mark">y</span>Yingying’s Personal Page</a>
+    <div class="nav-links">
+      <div class="section-links"><a href="#projects">Projects</a><a href="#papers">Papers</a></div>
+      <div class="profile-links"><a href="https://github.com/yvvonie">GitHub <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=vMy_RYEAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </nav>
+</header>
 <main id="main"><section class="hero" aria-labelledby="name">
-<div class="intro"><p class="eyebrow">Computer science &amp; engineering</p><h1 id="name">Yingying <em>Guo</em><span class="period">.</span></h1>
-<img class="portrait" src="assets/yingying-coast.webp?v=collage" width="960" height="1141" alt="Two photos of Yingying Guo by the ocean, looking toward the mountains and walking across the lawn.">
+<div class="intro"><p class="eyebrow">Computer science &amp; engineering</p><div class="identity"><h1 id="name">Yingying<br><em>Guo</em><span class="period">.</span></h1>
+<img class="portrait" src="assets/yingying-coast.webp?v=collage" width="960" height="1141" alt="Two photos of Yingying Guo by the ocean, looking toward the mountains and walking across the lawn."></div>
 <p class="lede">How do AI agents learn from experience?</p>
-<p>I’m an undergraduate at The Chinese University of Hong Kong, Shenzhen. I’m currently taking an internship at Shanghai AI Laboratory. I build environments for studying how agents reason, adapt, and act across repeated interactions.</p>
+<p>I’m an undergraduate at The Chinese University of Hong Kong, Shenzhen. I’m currently taking an internship at Shanghai AI Laboratory. I build environments for agent evaluation and use trajectory data to study how agents reason and adapt under different agent harnesses.</p>
 <a class="primary" href="#projects">Explore my projects</a></div>
 <figure class="demo"><div class="figtop"><span>EVOPLAY</span><span>Game environment</span></div><div class="gridwrap"><div id="board" role="img" aria-label="Illustrative Four in a Row board with an orange diagonal"></div></div><figcaption><div><span class="caption">How do agents evolve in playing games?</span><strong>Four in a Row</strong></div><button hidden id="replay" type="button">Replay moves</button></figcaption></figure>
 </section>
@@ -55,11 +63,23 @@
 </article>
 </div>
 <div class="project-controls" hidden>
-  <button type="button" aria-controls="project-track" aria-label="Previous project" id="project-prev">←</button>
-  <button type="button" aria-controls="project-track" aria-label="Next project" id="project-next">→</button>
+  <button type="button" aria-controls="project-track" aria-label="Previous project" id="project-prev">
+    <svg aria-hidden="true" focusable="false" viewBox="210 175 650 650">
+      <defs><linearGradient id="prev-green" x1="100%" x2="0%" y1="0" y2="0">
+        <stop stop-color="#568b72" stop-opacity=".58"/><stop offset="1" stop-color="#164e42"/>
+      </linearGradient></defs>
+      <path fill="url(#prev-green)" d="M635.733333 490.666667l174.933334 174.933333-64 59.733333-234.666667-234.666666L746.666667 256 810.666667 315.733333l-174.933334 174.933334z m-260.266666 0l174.933333 174.933333-59.733333 59.733333L256 490.666667 490.666667 256l59.733333 59.733333-174.933333 174.933334z"/>
+    </svg></button>
+  <button type="button" aria-controls="project-track" aria-label="Next project" id="project-next">
+    <svg aria-hidden="true" focusable="false" viewBox="210 175 650 650">
+      <defs><linearGradient id="next-green" x1="0%" x2="100%" y1="0" y2="0">
+        <stop stop-color="#568b72" stop-opacity=".58"/><stop offset="1" stop-color="#164e42"/>
+      </linearGradient></defs>
+      <path fill="url(#next-green)" d="M430.933333 490.666667L256 665.6 315.733333 725.333333l234.666667-234.666666L315.733333 256 256 315.733333l174.933333 174.933334z m256 0L512 665.6l59.733333 59.733333 234.666667-234.666666L576 256 512 315.733333l174.933333 174.933334z"/>
+    </svg></button>
 </div>
 </div></section>
-<section class="section papers" id="papers"><div class="section-heading"><h2>Selected papers</h2><span>2026</span></div>
+<section class="section papers" id="papers"><div class="section-heading"><h2>Papers</h2><span>2026</span></div>
 <article><div><h3><a href="https://arxiv.org/abs/2608.07490">Experience-Sensitive Game Learning: A Behavioral Study of Humans and Language Agents</a></h3><p><b>Yingying Guo</b>, Zhuoxuan Ju, Ruibo Ming, Ruicheng Feng, and Jinjin Gu</p></div><a class="paperlink" href="https://arxiv.org/abs/2608.07490">arXiv:2608.07490</a></article>
 <article><div><h3><a href="https://arxiv.org/abs/2608.12416">RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills</a></h3><p>Runyi Zhao et al. · NeurIPS 2026 Competition Track</p></div><a class="paperlink" href="https://arxiv.org/abs/2608.12416">arXiv:2608.12416</a></article>
 <article><div><h3><a href="https://arxiv.org/abs/2604.19162">Mind the Unseen Mass: Unmasking LLM Hallucinations via Soft-Hybrid Alphabet Estimation</a></h3><p>Hongxing Pan, <b>Yingying Guo</b>, Wenqing Kuang, and Jiashi Lu</p></div><a class="paperlink" href="https://arxiv.org/abs/2604.19162">arXiv:2604.19162</a></article></section></main>
