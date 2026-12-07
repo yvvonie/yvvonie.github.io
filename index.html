@@ -1,30 +1,59 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>yvvonie · Yingying Guo</title><meta name="description" content="Yingying Guo studies how AI agents learn from experience. Explore her research, software projects, and papers.">
-<link rel="stylesheet" href="style.css"><script src="board.js" defer></script></head>
+<link rel="stylesheet" href="style.css"><script src="board.js" defer></script><script src="projects.js" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
-<header><nav aria-label="Main navigation"><a class="brand" href="#top"><span aria-hidden="true" class="mark">y</span>yvvonie</a><div><a href="#projects">Projects</a><a href="#papers">Papers</a><a href="https://github.com/yvvonie">GitHub</a></div></nav></header>
+<header><nav aria-label="Main navigation"><a class="brand" href="#top"><span aria-hidden="true" class="mark">y</span>yvvonie</a><div><a href="#projects">Projects</a><a href="#papers">Papers</a><a href="https://github.com/yvvonie">GitHub</a><a href="https://scholar.google.com/citations?user=vMy_RYEAAAAJ">Google Scholar</a></div></nav></header>
 <main id="main"><section class="hero" aria-labelledby="name">
 <div class="intro"><p class="eyebrow">Computer science &amp; engineering</p><h1 id="name">Yingying<br><em>Guo</em><span class="period">.</span></h1>
 <p class="lede">How do AI agents learn from experience?</p>
-<p>I’m an undergraduate at The Chinese University of Hong Kong, Shenzhen. I’m currently an intern at Shanghai AI Laboratory. I build environments for studying how agents reason, adapt, and act across repeated interactions.</p>
+<p>I’m an undergraduate at The Chinese University of Hong Kong, Shenzhen. I’m currently taking an internship at Shanghai AI Laboratory. I build environments for studying how agents reason, adapt, and act across repeated interactions.</p>
 <a class="primary" href="#projects">Explore my projects</a></div>
 <figure class="demo"><div class="figtop"><span>EVOPLAY</span><span>Game environment</span></div><div class="gridwrap"><div id="board" role="img" aria-label="Illustrative Four in a Row board with an orange diagonal"></div></div><figcaption><div><span class="caption">How do agents evolve in playing games?</span><strong>Four in a Row</strong></div><button hidden id="replay" type="button">Replay moves</button></figcaption></figure>
 </section>
-<section class="section" id="projects"><div class="section-heading"><h2>Selected projects</h2><span>Code &amp; experiments</span></div>
-<div class="projects">
-<article><p class="eyebrow">Agent evaluation</p><h3>EvoPLAY</h3>
-<img class="project-overview" src="assets/projects/evoplay.png" width="1200" height="548" loading="lazy" alt="Humans and language agents play repeated strategy games. Their decisions are compared move by move.">
-<div class="links"><a href="https://github.com/JasonGUTU/EvoPlay" aria-label="EvoPLAY GitHub repository">GitHub</a><a href="https://arxiv.org/abs/2608.07490">arXiv paper</a></div></article>
-<article><p class="eyebrow">Robotics benchmark</p><h3>RoboSynChallenge</h3>
-<img class="project-overview" src="assets/projects/robosynchallenge.png" width="1200" height="548" loading="lazy" alt="A robot opens a drawer and places an object inside in simulation. Policies trained on synthetic data are evaluated on real robots.">
-<div class="links"><a href="https://github.com/EDEM-AI/RoboSynChallenge" aria-label="RoboSynChallenge GitHub repository">GitHub</a><a href="https://github.com/EDEM-AI/RoboSynChallenge/pull/1">Drawer task (PR #1)</a><a href="https://arxiv.org/abs/2608.12416">arXiv paper</a><a href="https://blog.neurips.cc/2026/07/28/neurips-2026-competitions-announced/">NeurIPS 2026</a></div></article>
-<article><p class="eyebrow">Robot simulation</p><h3>EmbodiChain</h3>
-<img class="project-overview" src="assets/projects/embodichain.png" width="1200" height="548" loading="lazy" alt="Vary objects, camera views, and robot poses in a simulated manipulation scene to generate training trajectories.">
-<div class="links"><a href="https://github.com/DexForce/EmbodiChain" aria-label="EmbodiChain GitHub repository">GitHub</a><a href="https://github.com/DexForce/EmbodiChain/pull/238">Data generation tutorial (PR #238)</a><a href="https://github.com/yvvonie/EmbodiChain">My fork</a></div></article>
-<article><p class="eyebrow">AI for Society · Course project</p><h3>MindScape Clinical OS</h3>
-<img class="project-overview" src="assets/projects/mindscape.png" width="1200" height="548" loading="lazy" alt="Speech analysis produces transcripts and acoustic emotion scores. Hybrid search retrieves material from 139 DSM-5 reference entries.">
-<div class="links"><a href="https://github.com/Yashwant-Bhyri/Mindscape" aria-label="MindScape GitHub repository">GitHub</a><a href="https://github.com/Yashwant-Bhyri/Mindscape/commit/290d8e6d41ea9452ca61739a0eb5b751d549fe4d">My contribution</a></div></article>
+<section class="section" id="projects"><div class="section-heading"><h2 id="projects-heading">Selected projects</h2>
+<div class="project-controls" hidden>
+  <span id="project-position" aria-live="polite" aria-atomic="true"></span>
+  <button type="button" aria-controls="project-track" aria-label="Previous project" id="project-prev">←</button>
+  <button type="button" aria-controls="project-track" aria-label="Next project" id="project-next">→</button>
+</div></div>
+<div class="projects" id="project-track" role="region" aria-labelledby="projects-heading" tabindex="0">
+<article>
+  <div class="project-copy">
+    <p class="eyebrow">Agent evaluation</p>
+    <h3>EvoPLAY</h3>
+    <p>I built a shared environment for strategy games and designed process-level metrics to compare how humans and language agents change their decisions over repeated games.</p>
+    <div class="links"><a href="https://github.com/JasonGUTU/EvoPlay" aria-label="EvoPLAY GitHub repository">GitHub</a><a href="https://arxiv.org/abs/2608.07490">arXiv paper</a></div>
+  </div>
+  <img class="project-overview" src="assets/projects/evoplay.png" width="1200" height="548" loading="lazy" alt="Illustrative process-level metrics across repeated games. The human curve rises steadily while the agent curve fluctuates.">
+</article>
+<article>
+  <div class="project-copy">
+    <p class="eyebrow">Robotics benchmark</p>
+    <h3>RoboSynChallenge</h3>
+    <p>I helped organize this NeurIPS competition and evaluate how policies trained on synthetic data perform on real robots. I added a simulation task in which a robot opens a drawer and places an object inside.</p>
+    <div class="links"><a href="https://github.com/EDEM-AI/RoboSynChallenge" aria-label="RoboSynChallenge GitHub repository">GitHub</a><a href="https://github.com/EDEM-AI/RoboSynChallenge/pull/1">Drawer task (PR #1)</a><a href="https://arxiv.org/abs/2608.12416">arXiv paper</a><a href="https://blog.neurips.cc/2026/07/28/neurips-2026-competitions-announced/">NeurIPS 2026</a></div>
+  </div>
+  <img class="project-overview" src="assets/projects/robosynchallenge.png" width="1200" height="548" loading="lazy" alt="A robot opens a drawer and places an object inside in simulation. Policies trained on synthetic data are evaluated on real robots.">
+</article>
+<article>
+  <div class="project-copy">
+    <p class="eyebrow">Robot simulation</p>
+    <h3>EmbodiChain</h3>
+    <p>I used EmbodiChain to build manipulation environments, including a drawer-opening task, and to generate training trajectories with different objects, cameras, and robot poses. I also wrote a tutorial on generating synthetic data with EmbodiChain.</p>
+    <div class="links"><a href="https://github.com/DexForce/EmbodiChain" aria-label="EmbodiChain GitHub repository">GitHub</a><a href="https://github.com/DexForce/EmbodiChain/pull/238">Data generation tutorial (PR #238)</a></div>
+  </div>
+  <img class="project-overview" src="assets/projects/embodichain.png" width="1200" height="548" loading="lazy" alt="Vary objects, camera views, and robot poses in a simulated manipulation scene to generate training trajectories.">
+</article>
+<article>
+  <div class="project-copy">
+    <p class="eyebrow">AI for Society · Course project</p>
+    <h3>MindScape Clinical OS</h3>
+    <p>For this multimodal clinical platform, I integrated speech transcription with acoustic emotion scores and built hybrid search over 139 DSM-5 reference entries.</p>
+    <div class="links"><a href="https://github.com/Yashwant-Bhyri/Mindscape" aria-label="MindScape GitHub repository">GitHub</a><a href="https://github.com/Yashwant-Bhyri/Mindscape/commit/290d8e6d41ea9452ca61739a0eb5b751d549fe4d">My contribution</a></div>
+  </div>
+  <img class="project-overview" src="assets/projects/mindscape.png" width="1200" height="548" loading="lazy" alt="Speech analysis produces transcripts and acoustic emotion scores. Hybrid search retrieves material from 139 DSM-5 reference entries.">
+</article>
 </div></section>
 <section class="section papers" id="papers"><div class="section-heading"><h2>Selected papers</h2><span>2026</span></div>
 <article><div><h3><a href="https://arxiv.org/abs/2608.07490">Experience-Sensitive Game Learning: A Behavioral Study of Humans and Language Agents</a></h3><p><b>Yingying Guo</b>, Zhuoxuan Ju, Ruibo Ming, Ruicheng Feng, and Jinjin Gu</p></div><a class="paperlink" href="https://arxiv.org/abs/2608.07490">arXiv:2608.07490</a></article>
